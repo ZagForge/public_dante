@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Dante</title>
+<title>Dante</title>
 <style>
   :root {
     --bg: #ffffff;
@@ -26,160 +26,43 @@
     color: var(--text);
     font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
     line-height: 1.6;
-    max-width: 760px;
+    max-width: 640px;
     margin: 0 auto;
-    padding: 2.5rem 1.25rem 4rem;
+    padding: 3rem 1.25rem 4rem;
+    text-align: center;
   }
-  h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
-  h2 { font-size: 1.2rem; margin-top: 2.5rem; color: var(--accent); }
-  h3 { font-size: 1rem; margin-top: 1.5rem; }
-  .subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 2rem; }
-  a { color: var(--accent); }
-  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.92rem; }
-  th, td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border); vertical-align: top; }
-  th { color: var(--muted); font-weight: 600; }
-  code { background: rgba(128,128,128,0.15); padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
-  ul { padding-left: 1.3rem; }
-  li { margin-bottom: 0.4rem; }
+  h1 { font-size: 2rem; margin-bottom: 0.25rem; }
+  p.tagline { color: var(--muted); margin-bottom: 2.5rem; }
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.85rem 1.75rem;
+    border-radius: 999px;
+    font-weight: 600;
+    margin-bottom: 2.5rem;
+  }
+  .links { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
+  .links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; }
+  .links a:hover { color: var(--accent); }
+  footer { margin-top: 3rem; color: var(--muted); font-size: 0.85rem; }
 </style>
 </head>
 <body>
 
-<h1>Privacy Policy di Dante</h1>
-<p class="subtitle">Ultimo aggiornamento: 20 settembre 2026</p>
+<h1>Dante</h1>
+<p class="tagline">Assistente personale su Telegram — meteo, promemoria, calendario, e altro.</p>
 
-<p>
-  Dante è un assistente personale su Telegram, sviluppato e gestito da ZagForge
-  (contatto: <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a>).
-  Questa pagina spiega quali dati Dante tratta, perché, e con chi li condivide.
-</p>
+<a class="btn" href="https://t.me/ZAGForgeDanteBot">Apri su Telegram</a>
 
-<h2>Chi può usare Dante</h2>
-<p>
-  Dante è un progetto personale, non un servizio pubblico aperto a chiunque:
-  l'accesso è concesso a singoli utenti conosciuti dall'amministratore.
-  Scrivendo al bot su Telegram si invia una richiesta di accesso, che un
-  amministratore approva o rifiuta manualmente.
-</p>
+<div class="links">
+  <a href="privacy_policy.html">Privacy Policy</a>
+  <a href="terms_of_service.html">Termini di servizio</a>
+  <a href="mailto:zagforge.lab@gmail.com">Contatti</a>
+</div>
 
-<h2>Quali dati tratta Dante</h2>
-
-<table>
-  <tr><th>Dato</th><th>Da dove arriva</th><th>Perché</th></tr>
-  <tr>
-    <td>Identità Telegram (id utente, username, nome, lingua)</td>
-    <td>Automaticamente da Telegram al primo contatto</td>
-    <td>Riconoscere chi scrive, rispondere nella lingua giusta</td>
-  </tr>
-  <tr>
-    <td>Numero di telefono</td>
-    <td>Condiviso volontariamente dall'utente (bottone Telegram)</td>
-    <td>Permettere a Dante di chiamare (promemoria non risposti, o su richiesta)</td>
-  </tr>
-  <tr>
-    <td>Posizione GPS</td>
-    <td>Condivisa volontariamente dall'utente</td>
-    <td>Meteo, ricerca locali/carburante nelle vicinanze — tenuta un'ora, poi richiesta di nuovo</td>
-  </tr>
-  <tr>
-    <td>Città preferite (casa/lavoro), cucina preferita, carburante preferito</td>
-    <td>Dette dall'utente in chat</td>
-    <td>Evitare di richiedere le stesse informazioni ad ogni domanda</td>
-  </tr>
-  <tr>
-    <td>Testo e messaggi vocali inviati a Dante</td>
-    <td>Scritti/registrati dall'utente</td>
-    <td>Capire la richiesta e generare una risposta</td>
-  </tr>
-  <tr>
-    <td>Cronologia della conversazione</td>
-    <td>Generata dall'uso del bot</td>
-    <td>Dare continuità alla conversazione — tenuta solo in memoria del processo, persa al riavvio</td>
-  </tr>
-  <tr>
-    <td>Refresh token OAuth del calendario Google</td>
-    <td>Concesso dall'utente collegando il proprio Google Calendar</td>
-    <td>Leggere gli eventi del calendario quando richiesto — <strong>sola lettura</strong>, Dante non crea, modifica o cancella nulla sul calendario</td>
-  </tr>
-  <tr>
-    <td>Comportamenti extra personalizzati</td>
-    <td>Testo libero impostato dall'utente</td>
-    <td>Personalizzare il modo in cui Dante risponde a quell'utente</td>
-  </tr>
-  <tr>
-    <td>Prenotazioni ristoranti (locale, orario, numero di persone, note)</td>
-    <td>Create dall'utente tramite Dante</td>
-    <td>Tenere traccia delle prenotazioni fatte</td>
-  </tr>
-  <tr>
-    <td>Avvisi di prezzo crypto impostati</td>
-    <td>Creati dall'utente</td>
-    <td>Notificare quando una soglia di prezzo scatta</td>
-  </tr>
-  <tr>
-    <td>Consumo di token / uso del bot</td>
-    <td>Generato dall'uso</td>
-    <td>Applicare le quote giornaliere ed eventuali limiti del piano Premium</td>
-  </tr>
-  <tr>
-    <td>Pagamenti Telegram Stars</td>
-    <td>Transazioni Premium effettuate dall'utente</td>
-    <td>Attivare/estendere il piano Premium</td>
-  </tr>
-</table>
-
-<h2>Con chi condividiamo i dati</h2>
-<p>
-  Per funzionare, Dante appoggia alcune elaborazioni a servizi esterni. Ogni
-  servizio riceve solo il dato necessario a quella specifica funzione:
-</p>
-<ul>
-  <li><strong>Telegram</strong> — la piattaforma di messaggistica stessa.</li>
-  <li><strong>Anthropic e/o OpenAI</strong> — il testo della conversazione (e la cronologia recente), per generare le risposte di Dante.</li>
-  <li><strong>OpenAI (Whisper)</strong> — i messaggi vocali inviati a Dante, per trascriverli in testo.</li>
-  <li><strong>ElevenLabs</strong> — il testo delle risposte, per sintetizzarle in voce (solo se l'utente ha attivato le risposte vocali).</li>
-  <li><strong>Google</strong> — se l'utente collega il calendario: il refresh token OAuth, per leggere gli eventi. Se il provider di ricerca locali è configurato su Google Places: la posizione, per cercare ristoranti/bar nelle vicinanze.</li>
-  <li><strong>MET Norway e OpenStreetMap/Nominatim</strong> — coordinate geografiche, per meteo e geocodifica (nessun dato identificativo dell'utente).</li>
-  <li><strong>CoinGecko</strong> — nessun dato personale: è la fonte dei prezzi crypto, letta dallo scheduler, non dall'utente direttamente.</li>
-  <li><strong>Twilio e/o Telnyx</strong> — il numero di telefono, solo quando Dante deve effettuare una chiamata.</li>
-</ul>
-<p>
-  Dante non vende dati a nessuno, e non li usa per pubblicità.
-</p>
-
-<h2>Quanto a lungo teniamo i dati</h2>
-<p>
-  I dati restano finché l'account è attivo. Un utente può chiedere la
-  cancellazione completa del proprio account in qualsiasi momento (vedi sotto).
-  I log applicativi sono conservati 30 giorni e poi ruotati automaticamente.
-  La cronologia della conversazione vive solo in memoria del processo Dante e
-  si perde ad ogni riavvio del servizio.
-</p>
-
-<h2>I tuoi diritti</h2>
-<p>
-  Puoi in qualsiasi momento:
-</p>
-<ul>
-  <li>vedere quali preferenze/dati Dante ha salvato su di te, chiedendolo direttamente in chat;</li>
-  <li>scollegare il calendario Google (comando "scollega il calendario" — revoca anche il permesso lato Google, non solo lato Dante);</li>
-  <li>chiedere la cancellazione completa del tuo account e di tutti i dati associati, scrivendo a <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a> o a un amministratore del bot.</li>
-</ul>
-
-<h2>Sicurezza</h2>
-<p>
-  I dati sono conservati su un server privato gestito da ZagForge. Le chiavi
-  di accesso ai servizi esterni non sono mai condivise con gli utenti né
-  esposte nelle risposte del bot. Nessun sistema è sicuro al 100%: se
-  individui una falla di sicurezza, segnalala a
-  <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a>.
-</p>
-
-<h2>Contatti</h2>
-<p>
-  Per qualsiasi domanda su questa privacy policy o sui dati trattati:
-  <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a>.
-</p>
+<footer>Un progetto di ZagForge.</footer>
 
 </body>
 </html>
