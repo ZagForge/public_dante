@@ -46,7 +46,7 @@
 <body>
 
 <h1>Privacy Policy di Dante</h1>
-<p class="subtitle">Ultimo aggiornamento: 20 settembre 2026</p>
+<p class="subtitle">Ultimo aggiornamento: 28 novembre 2026</p>
 
 <p>
   Dante è un assistente personale su Telegram, sviluppato e gestito da ZagForge
@@ -54,12 +54,21 @@
   Questa pagina spiega quali dati Dante tratta, perché, e con chi li condivide.
 </p>
 
+<h2>Titolare del trattamento</h2>
+<p>
+  Il titolare del trattamento dei dati personali è Antonio Garofalo
+  (ZagForge), contattabile a <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a>.
+</p>
+
 <h2>Chi può usare Dante</h2>
 <p>
-  Dante è un progetto personale, non un servizio pubblico aperto a chiunque:
-  l'accesso è concesso a singoli utenti conosciuti dall'amministratore.
-  Scrivendo al bot su Telegram si invia una richiesta di accesso, che un
-  amministratore approva o rifiuta manualmente.
+  Dante è un progetto personale, non un servizio pubblico aperto a chiunque.
+  Scrivendo al bot su Telegram si invia una richiesta di accesso, che di norma
+  un amministratore approva o rifiuta manualmente; l'amministratore può anche
+  aprire l'accesso per un periodo, e in quel caso chi scrive per la prima volta
+  entra subito. Dante può essere aggiunto anche a un gruppo, sempre su
+  approvazione: in un gruppo l'identità trattata è quella del gruppo (id e
+  titolo), non quella dei singoli membri.
 </p>
 
 <h2>Quali dati tratta Dante</h2>
@@ -67,24 +76,29 @@
 <table>
   <tr><th>Dato</th><th>Da dove arriva</th><th>Perché</th></tr>
   <tr>
-    <td>Identità Telegram (id utente, username, nome, lingua)</td>
-    <td>Automaticamente da Telegram al primo contatto</td>
-    <td>Riconoscere chi scrive, rispondere nella lingua giusta</td>
+    <td>Identità Telegram (id della chat, username, nome, lingua) e data dell'ultimo accesso</td>
+    <td>Automaticamente da Telegram al primo contatto e a ogni messaggio</td>
+    <td>Riconoscere chi scrive, rispondere nella lingua giusta, gestire gli accessi</td>
   </tr>
   <tr>
     <td>Numero di telefono</td>
     <td>Condiviso volontariamente dall'utente (bottone Telegram)</td>
-    <td>Permettere a Dante di chiamare (promemoria non risposti, o su richiesta)</td>
+    <td>Permettere a Dante di chiamare, quando le chiamate sono attive (promemoria o su richiesta). Non viene mai mostrato al modello linguistico</td>
   </tr>
   <tr>
     <td>Posizione GPS</td>
     <td>Condivisa volontariamente dall'utente</td>
-    <td>Meteo, ricerca locali/carburante nelle vicinanze — tenuta un'ora, poi richiesta di nuovo</td>
+    <td>Meteo e ricerca dei carburanti nelle vicinanze — tenuta un'ora, poi richiesta di nuovo. Le coordinate non vengono mai mostrate al modello linguistico. Se la salvi come casa o lavoro, resta solo il nome della località, mai la via</td>
   </tr>
   <tr>
-    <td>Città preferite (casa/lavoro), cucina preferita, carburante preferito</td>
-    <td>Dette dall'utente in chat</td>
+    <td>Preferenze (città di casa e di lavoro, carburante preferito, ecc.)</td>
+    <td>Dette dall'utente in chat o impostate dalle sue schermate</td>
     <td>Evitare di richiedere le stesse informazioni ad ogni domanda</td>
+  </tr>
+  <tr>
+    <td>Agenda, promemoria e routine, liste della spesa, impostazioni del riepilogo giornaliero</td>
+    <td>Create dall'utente (in chat o dai pulsanti)</td>
+    <td>Funzionare: ricordare, ricordarti all'ora giusta, mostrare le liste. Restano finché l'utente li cancella</td>
   </tr>
   <tr>
     <td>Testo e messaggi vocali inviati a Dante</td>
@@ -97,34 +111,19 @@
     <td>Dare continuità alla conversazione — tenuta solo in memoria del processo, persa al riavvio</td>
   </tr>
   <tr>
-    <td>Refresh token OAuth del calendario Google</td>
-    <td>Concesso dall'utente collegando il proprio Google Calendar</td>
-    <td>Leggere gli eventi del calendario quando richiesto — <strong>sola lettura</strong>, Dante non crea, modifica o cancella nulla sul calendario</td>
-  </tr>
-  <tr>
     <td>Comportamenti extra personalizzati</td>
-    <td>Testo libero impostato dall'utente</td>
+    <td>Testo libero impostato dall'amministratore per quell'utente</td>
     <td>Personalizzare il modo in cui Dante risponde a quell'utente</td>
   </tr>
   <tr>
-    <td>Prenotazioni ristoranti (locale, orario, numero di persone, note)</td>
-    <td>Create dall'utente tramite Dante</td>
-    <td>Tenere traccia delle prenotazioni fatte</td>
-  </tr>
-  <tr>
-    <td>Avvisi di prezzo crypto impostati</td>
-    <td>Creati dall'utente</td>
-    <td>Notificare quando una soglia di prezzo scatta</td>
-  </tr>
-  <tr>
-    <td>Consumo di token / uso del bot</td>
+    <td>Consumo di token e uso del bot (per giorno), richieste fuori tema e pause</td>
     <td>Generato dall'uso</td>
-    <td>Applicare le quote giornaliere ed eventuali limiti del piano Premium</td>
+    <td>Applicare la quota giornaliera e i limiti d'uso, contenere i costi, proteggere il servizio dagli abusi</td>
   </tr>
   <tr>
-    <td>Pagamenti Telegram Stars</td>
-    <td>Transazioni Premium effettuate dall'utente</td>
-    <td>Attivare/estendere il piano Premium</td>
+    <td>Pagamenti in Telegram Stars e pacchetti acquistati o concessi (funzione, quantità, scadenza)</td>
+    <td>Transazioni effettuate dall'utente, o concessioni dell'amministratore</td>
+    <td>Attivare i pacchetti, farli scadere, gestire i rimborsi. Dante non vede né conserva dati di carte o di pagamento: passa tutto da Telegram</td>
   </tr>
 </table>
 
@@ -135,22 +134,33 @@
 </p>
 <ul>
   <li><strong>Telegram</strong> — la piattaforma di messaggistica stessa.</li>
-  <li><strong>Anthropic e/o OpenAI</strong> — il testo della conversazione (e la cronologia recente), per generare le risposte di Dante.</li>
+  <li><strong>Anthropic</strong> — il testo della conversazione (e la cronologia recente), la data e l'ora, le preferenze utili e le voci di agenda, routine e liste che il modello legge per rispondere, per generare le risposte di Dante.</li>
   <li><strong>OpenAI (Whisper)</strong> — i messaggi vocali inviati a Dante, per trascriverli in testo.</li>
   <li><strong>ElevenLabs</strong> — il testo delle risposte, per sintetizzarle in voce (solo se l'utente ha attivato le risposte vocali).</li>
-  <li><strong>Google</strong> — se l'utente collega il calendario: il refresh token OAuth, per leggere gli eventi. Se il provider di ricerca locali è configurato su Google Places: la posizione, per cercare ristoranti/bar nelle vicinanze.</li>
-  <li><strong>MET Norway e OpenStreetMap/Nominatim</strong> — coordinate geografiche, per meteo e geocodifica (nessun dato identificativo dell'utente).</li>
-  <li><strong>CoinGecko</strong> — nessun dato personale: è la fonte dei prezzi crypto, letta dallo scheduler, non dall'utente direttamente.</li>
+  <li><strong>MET Norway e OpenStreetMap/Nominatim</strong> — il nome di un luogo o le sue coordinate, per meteo e geocodifica (nessun dato identificativo dell'utente).</li>
+  <li><strong>Ministero delle Imprese e del Made in Italy (dati aperti sui carburanti)</strong> — Dante scarica i prezzi pubblici e cerca in locale: la tua posizione non viene inviata.</li>
   <li><strong>Twilio e/o Telnyx</strong> — il numero di telefono, solo quando Dante deve effettuare una chiamata.</li>
 </ul>
 <p>
+  Alcuni di questi servizi trattano i dati anche fuori dallo Spazio economico
+  europeo (per esempio negli Stati Uniti), secondo le condizioni del fornitore.
   Dante non vende dati a nessuno, e non li usa per pubblicità.
 </p>
+
+<h2>Su quale base trattiamo i dati</h2>
+<ul>
+  <li><strong>Per fornirti il servizio che chiedi</strong> (agenda, promemoria, liste, risposte, pacchetti): è la base per quasi tutti i dati della tabella.</li>
+  <li><strong>Con il tuo consenso</strong>, per ciò che condividi con un gesto volontario, come il numero di telefono o la posizione. Puoi ritirarlo in qualsiasi momento cancellando il dato dalle tue preferenze.</li>
+  <li><strong>Per un interesse legittimo</strong> di ZagForge, per i limiti d'uso, i registri tecnici e la protezione del servizio dagli abusi.</li>
+  <li><strong>Per obbligo di legge</strong>, dove è richiesto di conservare registrazioni contabili.</li>
+</ul>
 
 <h2>Quanto a lungo teniamo i dati</h2>
 <p>
   I dati restano finché l'account è attivo. Un utente può chiedere la
-  cancellazione completa del proprio account in qualsiasi momento (vedi sotto).
+  cancellazione completa del proprio account in qualsiasi momento (vedi sotto):
+  insieme all'account si cancellano preferenze, agenda, routine, liste, consumi,
+  pagamenti e pacchetti registrati da Dante.
   I log applicativi sono conservati 30 giorni e poi ruotati automaticamente.
   La cronologia della conversazione vive solo in memoria del processo Dante e
   si perde ad ogni riavvio del servizio.
@@ -161,9 +171,10 @@
   Puoi in qualsiasi momento:
 </p>
 <ul>
-  <li>vedere quali preferenze/dati Dante ha salvato su di te, chiedendolo direttamente in chat;</li>
-  <li>scollegare il calendario Google (comando "scollega il calendario" — revoca anche il permesso lato Google, non solo lato Dante);</li>
-  <li>chiedere la cancellazione completa del tuo account e di tutti i dati associati, scrivendo a <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a> o a un amministratore del bot.</li>
+  <li>vedere quali preferenze e dati Dante ha salvato su di te, dal comando <code>/me</code> o chiedendolo in chat;</li>
+  <li>modificare o cancellare le tue preferenze, l'agenda, le routine e le liste dalle loro schermate;</li>
+  <li>chiedere la cancellazione completa del tuo account e di tutti i dati associati, scrivendo a <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a>;</li>
+  <li>proporre reclamo all'autorità di controllo: in Italia il <a href="https://www.garanteprivacy.it">Garante per la protezione dei dati personali</a>.</li>
 </ul>
 
 <h2>Sicurezza</h2>
@@ -173,6 +184,13 @@
   esposte nelle risposte del bot. Nessun sistema è sicuro al 100%: se
   individui una falla di sicurezza, segnalala a
   <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a>.
+</p>
+
+<h2>Modifiche a questa informativa</h2>
+<p>
+  Questa informativa può essere aggiornata nel tempo, per esempio quando Dante
+  acquista nuove funzioni. La data in cima alla pagina indica l'ultimo
+  aggiornamento.
 </p>
 
 <h2>Contatti</h2>

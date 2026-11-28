@@ -41,28 +41,29 @@
 <body>
 
 <h1>Termini di servizio di Dante</h1>
-<p class="subtitle">Ultimo aggiornamento: 20 settembre 2026</p>
+<p class="subtitle">Ultimo aggiornamento: 28 novembre 2026</p>
 
 <p>
   Dante è un assistente personale su Telegram sviluppato e gestito da ZagForge
-  (contatto: <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a>).
+  (Antonio Garofalo; contatto: <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a>).
   Usando Dante accetti questi termini.
 </p>
 
 <h2>Cos'è Dante</h2>
 <p>
   Dante è un progetto personale, non un prodotto commerciale con garanzie di
-  servizio. Risponde a domande su meteo, promemoria e routine, prezzi
-  carburante, ricerca locali, prezzi e avvisi crypto, e — se colleghi il tuo
-  Google Calendar — legge (in sola lettura) i tuoi eventi. Può rispondere a
-  testo o a voce, e in alcuni casi chiamarti telefonicamente.
+  servizio. Risponde a domande su meteo e prezzi dei carburanti, tiene
+  l'agenda, i promemoria e le routine, le liste della spesa e un riepilogo
+  giornaliero, e nei gruppi può fare sondaggi. Può rispondere a testo o a voce,
+  e in alcuni casi chiamarti telefonicamente.
 </p>
 
 <h2>Accesso</h2>
 <p>
-  L'accesso a Dante è concesso su approvazione manuale di un amministratore.
-  L'amministratore può revocare l'accesso in qualsiasi momento, senza
-  preavviso, in particolare in caso di uso improprio del bot.
+  L'accesso a Dante è concesso, di norma, su approvazione manuale di un
+  amministratore; l'amministratore può aprirlo per un periodo a chi scrive per
+  la prima volta. L'amministratore può revocare l'accesso in qualsiasi momento,
+  senza preavviso, in particolare in caso di uso improprio del bot.
 </p>
 
 <h2>Uso consentito</h2>
@@ -73,25 +74,49 @@
 <ul>
   <li>usare Dante per inviare contenuti illegali, molesti o dannosi verso terzi;</li>
   <li>tentare di aggirare i limiti di sicurezza o le protezioni del bot (prompt injection, jailbreak e simili);</li>
-  <li>usare Dante per automatizzare abusi verso i servizi esterni a cui si appoggia (LLM, meteo, chiamate, calendario);</li>
+  <li>usare Dante per automatizzare abusi verso i servizi esterni a cui si appoggia (modello linguistico, meteo, chiamate);</li>
   <li>rivendere o ridistribuire l'accesso a Dante a terzi.</li>
 </ul>
 
-<h2>Calendario Google</h2>
+<h2>Limiti d'uso</h2>
 <p>
-  Se colleghi il tuo Google Calendar, Dante ottiene accesso in <strong>sola
-  lettura</strong> ai tuoi calendari — non crea, modifica o cancella mai
-  eventi. Puoi scollegarlo in qualsiasi momento chiedendolo in chat; questo
-  cancella il permesso sia lato Dante sia lato Google.
+  Dante applica limiti d'uso: una quota giornaliera di token, un massimo di
+  richieste all'ora e un tetto alle funzioni che costano (per esempio le
+  chiamate). Chi li supera, o scrive ripetutamente richieste estranee al
+  servizio, può essere messo in pausa per qualche ora.
 </p>
 
-<h2>Piano Premium</h2>
+<h2>Pacchetti a pagamento</h2>
 <p>
-  Dante offre un piano Premium opzionale, acquistabile con Telegram Stars, che
-  aumenta la quota giornaliera di utilizzo. È un acquisto a tempo (estende la
-  scadenza del piano di un numero di giorni fisso) — non è un abbonamento
-  ricorrente automatico. I pagamenti passano interamente da Telegram; Dante
-  non gestisce né vede dati di pagamento.
+  Dante offre pacchetti opzionali, acquistabili con Telegram Stars con
+  <code>/premium</code>, che ampliano i limiti di una funzione (per esempio i
+  token al giorno, le liste, le routine). Ogni pacchetto dura 30 giorni, tranne
+  le chiamate, che si comprano a credito e non scadono. Sono acquisti singoli:
+  non si rinnovano da soli, e non sono un abbonamento ricorrente. I pagamenti
+  passano interamente da Telegram; Dante non gestisce né vede dati di
+  pagamento.
+</p>
+<p>
+  Quantità e prezzi possono cambiare, ma valgono solo per gli acquisti futuri:
+  un pacchetto già comprato resta com'era al momento dell'acquisto. Per chiedere
+  il rimborso di un pagamento scrivi a <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a>: se lo accoglie,
+  restituiamo le Stars di quel pagamento e i pacchetti ottenuti con quel
+  pagamento decadono. L'amministratore può anche concedere pacchetti senza
+  pagamento, con le stesse regole.
+</p>
+
+<h2>Diritto di recesso</h2>
+<p>
+  Se sei un consumatore, un pacchetto è un contenuto digitale che si attiva
+  subito dopo il pagamento. Acquistandolo chiedi l'attivazione immediata e
+  prendi atto che, una volta attivato, perdi il diritto di recesso di 14 giorni
+  previsto per i contratti a distanza.
+</p>
+
+<h2>Assistenza sui pagamenti</h2>
+<p>
+  Per qualsiasi problema con un pagamento usa il comando <code>/paysupport</code> o scrivi a <a href="mailto:zagforge.lab@gmail.com">zagforge.lab@gmail.com</a>. Se un
+  pacchetto non viene attivato come descritto, il pagamento viene rimborsato.
 </p>
 
 <h2>Limiti del servizio</h2>
@@ -100,17 +125,18 @@
   disponibilità, accuratezza o continuità del servizio. Le risposte generate
   da un modello linguistico possono contenere errori — non usare Dante come
   unica fonte per decisioni importanti (mediche, legali, finanziarie, di
-  sicurezza). Il servizio può essere modificato, sospeso o interrotto in
-  qualsiasi momento, senza preavviso.
+  sicurezza). Il servizio può essere modificato, sospeso (anche per
+  manutenzione) o interrotto in qualsiasi momento, senza preavviso.
 </p>
 
 <h2>Responsabilità</h2>
 <p>
   Dante viene fornito "così com'è". ZagForge non è responsabile per danni
   derivanti dall'uso o dall'impossibilità di usare il servizio, incluse
-  eventuali imprecisioni nelle informazioni fornite (meteo, prezzi, orari,
-  eventi di calendario) o interruzioni causate da servizi esterni di cui
-  Dante si serve.
+  eventuali imprecisioni nelle informazioni fornite (meteo, prezzi dei
+  carburanti, orari, promemoria) o interruzioni causate da servizi esterni di
+  cui Dante si serve. I prezzi dei carburanti sono quelli pubblicati dal
+  Ministero e possono essere vecchi o errati.
 </p>
 
 <h2>Dati personali</h2>
